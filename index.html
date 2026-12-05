@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="JollyRx plant vault and quote routing demo with fictional data.">
+  <meta name="theme-color" content="#f5f2f0">
+  <title>JollyRx · Plant Vault</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="#vault" class="brand" aria-label="JollyRx home"><span class="brand-mark" aria-hidden="true">✳</span> Jolly<span class="brand-accent">Rx</span></a>
+    <nav aria-label="Workspace">
+      <a href="#vault" aria-current="page">Plant Vault</a>
+      <a href="#quotes">RFQ Inbox <span id="nav-count"></span></a>
+      <a href="#catalog">Masked Catalog</a>
+    </nav>
+    <span class="mode"><i></i> Fictional demo</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="JollyRx workspace overview">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> JOLLYRX / CREATOR WORKSPACE</p>
+        <h1>Plant records.<br><em>Masked by design.</em></h1>
+        <p class="lede">Manage plant records, preview what buyers see, and track every quote by its masked Node ID.</p>
+      </div>
+      <div class="ribbon" aria-hidden="true"><div class="ribbon-track"></div></div>
+      <div class="hero-foot">
+        <a href="#workspace" class="desk-link"><span aria-hidden="true">↓</span> Open workspace</a>
+        <span class="hero-code">PLANT VAULT <span>↔</span> QUOTE INTAKE</span>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" aria-labelledby="view-title">
+      <div class="view-head">
+        <div>
+          <h2 id="view-title">Plant Vault</h2>
+          <p id="view-description"></p>
+        </div>
+        <button class="button" id="add-plant" type="button"><span aria-hidden="true">＋</span> Add demo plant</button>
+      </div>
+      <div class="table-panel" id="records">
+        <form class="filters" id="filters" role="search">
+          <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" aria-label="Search records" placeholder="Search node or plant"></label>
+          <label class="filter-label"><span id="filter-title">Certification</span><select id="filter"></select></label>
+          <output id="result-count"></output>
+        </form>
+        <div class="table-wrap"><table><thead id="columns"></thead><tbody id="rows"></tbody></table></div>
+        <p class="empty" id="empty" hidden>No matching records.</p>
+      </div>
+      <div class="catalog" id="catalog-grid" hidden></div>
+      <p class="demo-note" id="demo-note">Fictional records only. Changes are stored in this browser.</p>
+      <p class="sr-only" id="live-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <div class="dialog-head">
+      <div><h2 id="editor-title"></h2><p id="editor-caption"></p></div>
+      <button class="close" type="button" aria-label="Close dialog">×</button>
+    </div>
+    <form id="editor-form">
+      <div id="editor-fields" class="editor-fields"></div>
+      <p role="alert" id="form-error"></p>
+      <button class="button" id="save-button" type="submit"></button>
+    </form>
+  </dialog>
+</body>
+</html>
