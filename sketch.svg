@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232">
+<style>text{font:27px monospace;fill:#111012}@media(prefers-reduced-motion:no-preference){.loop{animation:run 3s linear infinite}.icon{animation:bob 2s ease-in-out infinite alternate}@keyframes run{to{stroke-dashoffset:-400}}@keyframes bob{to{transform:translateY(-19px) rotate(6deg)}}}</style>
+<rect width="1120" height="232" fill="#fffcf6"/><text x="45" y="52">06 / who can see the supplier?</text><text x="42" y="144" style="font:italic bold 78px Georgia,serif">JollyRx</text><text x="46" y="200" style="fill:#1933f9">masked suppliers / quote requests</text>
+<path class="loop" d="M715 196C817 207 828 121 782 141S835 264 1118 155" stroke-dasharray="80 20" stroke-width="5" stroke="#1933f9" fill="none"/>
+<g transform="translate(944 109)"><g class="icon" stroke="#181818" stroke-linejoin="round" stroke-width="5" fill="#fffcf6"><path d="M0 65V-8Q-65-7-66-59Q0-66 0-8Q10-57 65-57Q60 0 0-8M-45 20H45L33 68H-33Z"/></g></g></svg>
